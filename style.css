@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    font-family: Roboto;
+}
+
+.articlespage-home-page h1 {
+    color: White;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.articlespage-home-page p {
+    color: white;
+}
+
+.articlespage-home-page {
+    background-color: #225db0;
+    height: 100vh;
+    padding: 20px;
+}
+
+.each-article-box {
+    width: 150px;
+    height: 100px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.each-article-box img {
+    height: 30px;
+}
+
+.each-article-box h2 {
+    font-size: 15px;
+    color: #1f2933;
+    padding-top: 10px;
+}
+
+.articlespage-home-page button {
+    background: transparent;
+    border: none;
+    margin: 0;
+
+}
+
+
+.article-each-page-container {
+    background-color: #225db0;
+    padding: 20px;
+    color: white;
+    height: 100vh;
+}
+
+.article-each-page-container h1 {
+    padding-top: 15px;
+    font-size: 25px;
+}
+
+.article-each-page-container li {
+    padding: 5px;
+}
+
+.btn {
+    height: 30px;
+}
